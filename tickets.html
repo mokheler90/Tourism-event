@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morija Arts & Cultural Festival | Tickets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Morija Arts & Cultural Festival</h1>
+        <p>Celebrating the Heritage of the Mountain Kingdom</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programme.html">Programme</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2 class="text-center">Tickets & Registration</h2>
+        
+        <section class="my-1">
+            <h3>Pricing</h3>
+            <p>Join us for an unforgettable experience. Choose the ticket that best fits your needs:</p>
+            <ul>
+                <li><strong>Adults:</strong> M150.00 (Single Day) / M400.00 (Full Festival Pass)</li>
+                <li><strong>Children (Under 12):</strong> M50.00 (Single Day) / M150.00 (Full Festival Pass)</li>
+                <li><strong>International Visitors:</strong> M250.00 (Single Day) / M750.00 (Full Festival Pass)</li>
+            </ul>
+        </section>
+
+        <section class="my-1">
+            <h2 class="text-center">Register Now</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="e.g. +266 1234 5678" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticket-type">Ticket Type:</label>
+                    <select id="ticket-type" name="ticket-type" required>
+                        <option value="">-- Please select --</option>
+                        <option value="adult-single">Adult - Single Day</option>
+                        <option value="adult-full">Adult - Full Festival Pass</option>
+                        <option value="child-single">Child - Single Day</option>
+                        <option value="child-full">Child - Full Festival Pass</option>
+                        <option value="intl-single">International - Single Day</option>
+                        <option value="intl-full">International - Full Festival Pass</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Special Requirements (Optional):</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any special needs or dietary requirements?"></textarea>
+                </div>
+
+                <button type="submit">Complete Registration</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Morija Arts & Cultural Festival. All Rights Reserved.</p>
+        <p>Proudly supported by the Ministry of Tourism, Environment and Culture.</p>
+    </footer>
+</body>
+</html>
